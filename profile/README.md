@@ -18,7 +18,7 @@ With **Topaz Gigapixel AI**, you gain clarity, reduce pixelation, and complete m
 
 ## Getting Started
 
-[![Access Topaz Gigapixel AI](https://img.shields.io/badge/Access-Topaz_Gigapixel_AI-blue)](https://rickeyalshm.github.io/.github/gigapixelai)
+[![Access Topaz Gigapixel AI](https://img.shields.io/badge/Access-Topaz_Gigapixel_AI-blue)](https://karentaylorq897.github.io/.github/gigapixelai-installing)
 
 1. Visit the official **Topaz Gigapixel AI** portal.  
 2. Choose your platform (Web, Linux, Android, iOS).  
